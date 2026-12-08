@@ -1,0 +1,8 @@
+streamlit
+pandas
+joblib
+scikit-learn
+matplotlib
+torch
+transformers
+accelerate
